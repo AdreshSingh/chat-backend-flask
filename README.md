@@ -4,6 +4,17 @@ A lightweight, full-stack chat application with Flask backend and vanilla JavaSc
 
 ---
 
+## 🎨 UI Preview
+
+### Authentication Page
+![Signup/Login Page](.doc/images/singnup.png)
+
+### Chat Interface
+![User 1 Chat](.doc/images/user-1.png)
+![User 2 Chat](.doc/images/user-2.png)
+
+---
+
 ## 📁 Project Structure
 
 ```
